@@ -1,1 +1,0 @@
-All style guides contained within this wiki were provided by YvanCywan (Hebi)
