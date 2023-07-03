@@ -1,4 +1,4 @@
-Thanks to the TES3MP team for providing this eventHooks documentation, I find just hosting it here is likely to be more helpful than rewriting it. 
+Many thanks to Uramer and Boyos999 for providing the original version of this document. Formerly tutorial.md.
 
 Using the customEventHooks API:
 ===
